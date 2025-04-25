@@ -1,4 +1,4 @@
-<h1 data-start="158" data-end="216" class="">How to Be a Coder (Even If You’re Not One) — With AI!</h1>
+
 <p data-start="218" data-end="411" class="">Welcome! If you've ever thought <em data-start="250" data-end="307">“I wish I could build something cool, but I don’t code”</em> — you’re in the right place. Thanks to AI, the world of software creation is more accessible than ever.</p>
 <p data-start="413" data-end="531" class="">This guide will walk you through <strong data-start="446" data-end="478">how to "code" using AI tools</strong>, even if you’ve never written a line of code before.</p>
 <hr data-start="533" data-end="536" class="">
